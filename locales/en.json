@@ -1,0 +1,138 @@
+{
+    "app": {
+        "title": "PharmaDepot Pro",
+        "subtitle": "Premium Pharmaceutical Wholesaler"
+    },
+    "nav": {
+        "home": "Home",
+        "catalogue": "Catalogue",
+        "admin": "Admin",
+        "contact": "Contact",
+        "login": "Login",
+        "logout": "Logout",
+        "cart": "Cart"
+    },
+    "home": {
+        "heroTitle": "Pharmaceutical Excellence",
+        "heroSubtitle": "Serving Professionals",
+        "heroText": "Secure supply, smart stock management, and express delivery for pharmacies and hospitals.",
+        "ctaCatalogue": "View Catalogue",
+        "ctaAccount": "Open an Account",
+        "categoriesTitle": "Top Categories",
+        "categoriesSubtitle": "Over 15,000 references available.",
+        "viewAll": "View All",
+        "featuredTitle": "Featured Products",
+        "featuredSubtitle": "Recommendations based on market trends",
+        "aiTooltip": "These products are suggested by our AI based on seasonal variations and your habits.",
+        "whyChoose": "Why Choose PharmaDepot?",
+        "whyChooseSubtitle": "State-of-the-art logistics infrastructure dedicated to your success.",
+        "features": {
+            "truckTitle": "H+24 Delivery",
+            "truckText": "Cold chain respected and full traceability from warehouse to your pharmacy.",
+            "shieldTitle": "GDP Certification",
+            "shieldText": "Full compliance with Good Distribution Practices and regulations.",
+            "searchTitle": "Smart Search",
+            "searchText": "Instantly find generic equivalents and check real-time stock."
+        }
+    },
+    "catalogue": {
+        "title": "Product Catalogue",
+        "searchPlaceholder": "Search (Name, Molecule, Lab)...",
+        "categoryAll": "All Categories",
+        "maxPrice": "Max Price",
+        "noResults": "No products match your criteria.",
+        "resetFilters": "Reset Filters",
+        "stockLow": "Low Stock",
+        "prescription": "Prescription Only",
+        "lab": "Lab",
+        "dosage": "Dosage",
+        "addToCart": "Add",
+        "outOfStock": "Out of Stock",
+        "priceHT": "Excl. Tax"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Our support team is available 24/7 for logistics emergencies.",
+        "formTitle": "Send us a message",
+        "name": "Name",
+        "email": "Email",
+        "subject": "Subject",
+        "message": "Message",
+        "send": "Send Message",
+        "subjects": {
+            "account": "Account Opening",
+            "tracking": "Order Tracking",
+            "claim": "Claim",
+            "other": "Other"
+        },
+        "headquarters": "Headquarters",
+        "phone": "Phone",
+        "freeCall": "Toll free",
+        "hours": "Hours",
+        "warehouse": "Central Warehouse",
+        "warehouseAccess": "Loading dock access via Logistics Street."
+    },
+    "client": {
+        "pharmacist": "Head Pharmacist",
+        "license": "License",
+        "editProfile": "Edit Profile",
+        "addresses": "My Addresses",
+        "status": "Account Status: Validated",
+        "statusInfo": "You have access to the full catalogue and negotiated wholesale prices.",
+        "orderHistory": "Order History",
+        "noOrders": "You haven't placed any orders yet.",
+        "table": {
+            "orderNo": "Order #",
+            "date": "Date",
+            "total": "Total Amount",
+            "status": "Status",
+            "documents": "Documents",
+            "details": "Details",
+            "invoice": "Invoice PDF",
+            "view": "View"
+        },
+        "statusLabel": {
+            "delivered": "Delivered",
+            "pending": "Pending",
+            "shipped": "Shipped",
+            "unknown": "Unknown"
+        }
+    },
+    "admin": {
+        "dashboard": "Admin Dashboard",
+        "addProduct": "Add Product",
+        "editProduct": "Edit Product",
+        "deleteProduct": "Delete",
+        "stockManagement": "Stock Management",
+        "alerts": "Stock Alerts",
+        "sales": "Revenue",
+        "stockValue": "Stock Value",
+        "form": {
+            "name": "Product Name",
+            "category": "Category",
+            "price": "Price",
+            "stock": "Stock",
+            "minStock": "Min Stock",
+            "manufacturer": "Manufacturer",
+            "expiry": "Expiry Date",
+            "lot": "Lot Number",
+            "image": "Image (URL or Upload)",
+            "save": "Save",
+            "cancel": "Cancel"
+        }
+    },
+    "cart": {
+        "title": "Your Professional Cart",
+        "empty": "Your cart is empty.",
+        "back": "Back to Catalogue",
+        "totalHT": "Total Excl. Tax",
+        "checkout": "Checkout",
+        "unitPrice": "U.P."
+    },
+    "chat": {
+        "title": "Pharma Assistant",
+        "placeholder": "Ask a question...",
+        "disclaimer": "AI assists with navigation. Always verify medical data.",
+        "error": "Sorry, a technical error occurred."
+    }
+}

@@ -1,0 +1,138 @@
+{
+    "app": {
+        "title": "PharmaDepot Pro",
+        "subtitle": "Grossiste Pharmaceutique Premium"
+    },
+    "nav": {
+        "home": "Accueil",
+        "catalogue": "Catalogue",
+        "admin": "Admin",
+        "contact": "Contact",
+        "login": "Connexion",
+        "logout": "Déconnexion",
+        "cart": "Panier"
+    },
+    "home": {
+        "heroTitle": "L'Excellence Pharmaceutique",
+        "heroSubtitle": "Au Service des Pros",
+        "heroText": "Approvisionnement sécurisé, gestion de stock intelligente et livraison express pour pharmacies et hôpitaux.",
+        "ctaCatalogue": "Consulter le Catalogue",
+        "ctaAccount": "Ouvrir un Compte",
+        "categoriesTitle": "Nos Catégories Phares",
+        "categoriesSubtitle": "Plus de 15,000 références disponibles.",
+        "viewAll": "Tout voir",
+        "featuredTitle": "Produits à la une",
+        "featuredSubtitle": "Recommandations basées sur les tendances du marché",
+        "aiTooltip": "Ces produits sont suggérés par notre intelligence artificielle en fonction des variations saisonnières et de vos habitudes.",
+        "whyChoose": "Pourquoi Choisir PharmaDepot ?",
+        "whyChooseSubtitle": "Une infrastructure logistique de pointe dédiée à votre réussite.",
+        "features": {
+            "truckTitle": "Livraison H+24",
+            "truckText": "Chaîne du froid respectée et traçabilité complète de l'entrepôt à votre officine.",
+            "shieldTitle": "Certification BPD",
+            "shieldText": "Conformité totale aux Bonnes Pratiques de Distribution et normes ANSM.",
+            "searchTitle": "Recherche Intelligente",
+            "searchText": "Trouvez instantanément des équivalents génériques et vérifiez les stocks en temps réel."
+        }
+    },
+    "catalogue": {
+        "title": "Catalogue Produits",
+        "searchPlaceholder": "Rechercher (Nom, Molécule, Labo)...",
+        "categoryAll": "Toutes Catégories",
+        "maxPrice": "Prix max",
+        "noResults": "Aucun produit ne correspond à vos critères.",
+        "resetFilters": "Réinitialiser les filtres",
+        "stockLow": "Stock faible",
+        "prescription": "Sur Ordonnance",
+        "lab": "Labo",
+        "dosage": "Dosage",
+        "addToCart": "Ajouter",
+        "outOfStock": "Rupture",
+        "priceHT": "HT"
+    },
+    "contact": {
+        "title": "Contactez-nous",
+        "subtitle": "Notre équipe support est disponible 24/7 pour les urgences logistiques.",
+        "formTitle": "Envoyez-nous un message",
+        "name": "Nom",
+        "email": "Email",
+        "subject": "Sujet",
+        "message": "Message",
+        "send": "Envoyer le message",
+        "subjects": {
+            "account": "Ouverture de compte",
+            "tracking": "Suivi de commande",
+            "claim": "Réclamation",
+            "other": "Autre"
+        },
+        "headquarters": "Siège Social",
+        "phone": "Téléphone",
+        "freeCall": "Numéro gratuit",
+        "hours": "Horaires",
+        "warehouse": "Entrepôt Central",
+        "warehouseAccess": "Accès quais de chargement via Rue de la Logistique."
+    },
+    "client": {
+        "pharmacist": "Pharmacien titulaire",
+        "license": "Licence",
+        "editProfile": "Modifier Profil",
+        "addresses": "Mes Adresses",
+        "status": "Statut Compte: Validé",
+        "statusInfo": "Vous avez accès à l'ensemble du catalogue et aux prix grossiste négociés.",
+        "orderHistory": "Historique des Commandes",
+        "noOrders": "Vous n'avez pas encore passé de commande.",
+        "table": {
+            "orderNo": "N° Commande",
+            "date": "Date",
+            "total": "Montant Total",
+            "status": "Statut",
+            "documents": "Documents",
+            "details": "Détails",
+            "invoice": "Facture PDF",
+            "view": "Voir"
+        },
+        "statusLabel": {
+            "delivered": "Livré",
+            "pending": "En traitement",
+            "shipped": "Expédié",
+            "unknown": "Inconnu"
+        }
+    },
+    "admin": {
+        "dashboard": "Tableau de Bord Administrateur",
+        "addProduct": "Ajouter un produit",
+        "editProduct": "Modifier",
+        "deleteProduct": "Supprimer",
+        "stockManagement": "Gestion des Stocks",
+        "alerts": "Alertes Stock",
+        "sales": "Chiffre d'affaires",
+        "stockValue": "Valeur Stock",
+        "form": {
+            "name": "Nom du Produit",
+            "category": "Catégorie",
+            "price": "Prix",
+            "stock": "Stock",
+            "minStock": "Stock Min.",
+            "manufacturer": "Laboratoire",
+            "expiry": "Date Expiration",
+            "lot": "Numéro Lot",
+            "image": "Image (URL ou Upload)",
+            "save": "Enregistrer",
+            "cancel": "Annuler"
+        }
+    },
+    "cart": {
+        "title": "Votre Panier Professionnel",
+        "empty": "Votre panier est vide.",
+        "back": "Retourner au catalogue",
+        "totalHT": "Total HT",
+        "checkout": "Finaliser la commande",
+        "unitPrice": "P.U."
+    },
+    "chat": {
+        "title": "Assistant Pharma",
+        "placeholder": "Posez une question...",
+        "disclaimer": "L'IA aide à la navigation. Vérifiez toujours les données médicales.",
+        "error": "Désolé, une erreur technique est survenue."
+    }
+}

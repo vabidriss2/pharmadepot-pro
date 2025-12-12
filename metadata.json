@@ -1,0 +1,7 @@
+{
+  "name": "PharmaDepot Pro",
+  "description": "Plateforme professionnelle de gestion et distribution pharmaceutique avec assistance IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
